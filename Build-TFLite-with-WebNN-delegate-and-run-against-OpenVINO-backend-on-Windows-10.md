@@ -16,7 +16,7 @@ Make sure the branch is `webnn_delegate`
 
 Setup `WEBNN_NATIVE_DIR` environment variable that points to the output folder of WebNN-native build, e.g.
 
-**Note: ** please use '/' separator instead of '\'.
+**Note:** please use '/' separator instead of '\'.
 ```shell
 > set WEBNN_NATIVE_DIR=<path_to_webnn-native>/out/Release/
 ```
